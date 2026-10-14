@@ -671,7 +671,7 @@ function renderDash(){
         <div class="todo-c">
           <div class="todo-n">${e(t.name)}${t.urgent?'<span class="badge badge-u" style="margin-left:6px;">緊急</span>':''}</div>
           <div class="todo-m">${e(schedDesc(t))} · ${e(t.cat)}</div>
-          ${t.note?`<div class="todo-m">${e(t.note)}</div>`:''}
+          ${t.note&&t.note!=='<p><br></p>'?`<div class="todo-m">${t.note}</div>`:''}
         </div>
         <div class="todo-acts">${sopLink}</div>
       </div>`;
